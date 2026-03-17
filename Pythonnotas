@@ -1,0 +1,15 @@
+nome = input("Digite seu nome: ")
+nota = float(input("Digite sua nota de 0 a 10: ").replace(",", "."))
+
+def verificar_nota(nota):
+    if nota >= 7:
+        return "Aprovado"
+    elif nota >= 5:
+        return "Recuperação"
+    else:
+        return "Reprovado"
+
+resultado = verificar_nota(nota)
+
+print("Nome:", nome)
+print("Resultado:", resultado)
